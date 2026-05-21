@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🍛 Curry & Co.</div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home">
+        <div class="hero-content">
+            <h1>Welcome to Curry & Co. 🍽️</h1>
+            <p>Authentic Indian cuisine made with love</p>
+            <a href="#menu" class="btn">View Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="butter-chicken.jpg" alt="Butter Chicken" class="menu-img">
+                <h3>Butter Chicken</h3>
+                <p>Creamy tomato based chicken curry</p>
+                <span class="price">₹280</span>
+            </div>
+            <div class="menu-card">
+                <img src="naan.jpg" alt="Garlic Naan" class="menu-img">
+                <h3>Garlic Naan</h3>
+                <p>Soft bread baked in tandoor oven</p>
+                <span class="price">₹60</span>
+            </div>
+            <div class="menu-card">
+                <img src="biryani.png" alt="Biryani" class="menu-img">
+                <h3>Biryani</h3>
+                <p>Fragrant basmati rice with spices</p>
+                <span class="price">₹320</span>
+            </div>
+            <div class="menu-card">
+                <img src="dal_makhani.jpg" alt="Dal Makhani" class="menu-img">
+                <h3>Dal Makhani</h3>
+                <p>Slow cooked black lentils in butter</p>
+                <span class="price">₹180</span>
+            </div>
+            <div class="menu-card">
+                <img src="spicy-paneer-tikka.jpg" alt="Paneer Tikka" class="menu-img">
+                <h3>Paneer Tikka</h3>
+                <p>Grilled cottage cheese with spices</p>
+                <span class="price">₹220</span>
+            </div>
+            <div class="menu-card">
+                <img src="gulab-jamun.jpg" alt="Gulab Jamun" class="menu-img">
+                <h3>Gulab Jamun</h3>
+                <p>Soft milk dumplings in sugar syrup</p>
+                <span class="price">₹80</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Us</h2>
+                <p> Curry & Co. has been serving authentic Indian food since 2005. We use only the freshest ingredients and traditional recipes passed down through generations.</p>
+                <p>Our chefs bring over 20 years of culinary experience to every dish we serve.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat">
+                    <h3>20+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat">
+                    <h3>50+</h3>
+                    <p>Menu Items</p>
+                </div>
+                <div class="stat">
+                    <h3>10k+</h3>
+                    <p>Happy Customers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <h3>📍 Address</h3>
+                <p>123 MG Road, Pune, Maharashtra</p>
+            </div>
+            <div class="contact-card">
+                <h3>📞 Phone</h3>
+                <p>+91 98765 43210</p>
+            </div>
+            <div class="contact-card">
+                <h3>⏰ Hours</h3>
+                <p>Mon-Sun: 11am - 11pm</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Spice Garden Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>
